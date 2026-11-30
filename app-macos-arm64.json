@@ -1,11 +1,11 @@
 {
-  "version": "0.6.2",
+  "version": "0.7.0",
   "platform": "macos-arm64",
-  "built_at": "2026-11-26T17:52:58+00:00",
+  "built_at": "2026-11-30T08:45:25+00:00",
   "minimum_os": "13.0",
   "signed": true,
-  "artifact": "ensemble_0.6.2_macos-arm64.zip",
-  "bytes": 30041122,
-  "sha256": "ddd6e0aedee7883e639a4216e4c11b9c25a1d2d0bae424a30d888779ef9f5d93",
-  "download_url": "https://github.com/gabgiani/ensemble-downloads/releases/download/app-mac-v0.6.2/ensemble_0.6.2_macos-arm64.zip"
+  "artifact": "ensemble_0.7.0_macos-arm64.zip",
+  "bytes": 35807546,
+  "sha256": "aef9fda7a98c5c652d5dddfd2a0a54a2c77b652b843abaf36d31d02921e22760",
+  "download_url": "https://github.com/gabgiani/ensemble-downloads/releases/download/app-mac-v0.7.0/ensemble_0.7.0_macos-arm64.zip"
 }
