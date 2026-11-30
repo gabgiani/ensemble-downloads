@@ -2,7 +2,7 @@
 
 Apps and installers for **Ensemble**, a workspace where a team puts the 3D model, the drawing, the discussion and the plan in one place. Educational version - free. Organizations - call us: +44 7446590764 or hello@dafo.ai
 
-- Factory digital twin: its first version is in the Mac app 0.6.2; the newest modules are in the web version. The Android (0.4.2) download does not include it yet. [What runs where](https://ensemble.dafonet.com/use-cases/factory-digital-twin.html#availability)
+- Factory digital twin and the other add-on modules need an organization licence. [What runs where](https://ensemble.dafonet.com/use-cases/factory-digital-twin.html#availability)
 
 - Website: https://ensemble.dafonet.com
 - Web version (by invitation): https://ensemble.dafonet.com/app/
@@ -31,6 +31,19 @@ Apps and installers for **Ensemble**, a workspace where a team puts the 3D model
 
 Notes are only as detailed as we can stand behind: versions before 0.3.0 were published without a changelog.
 
+### 0.7.0 · 2026-11-30 · Organization licences, and the digital twin in every download
+- Add-on modules need an organization licence with editor and guest seats; without one, the workspace, 3D, drawings and planning work as before
+- Production flow of a plant: see how each product goes through it and define it by tapping the plan
+- Mac, Android and Quest downloads with the same features as the web version
+
+_En español: Licencias por organización, y el gemelo digital en todas las descargas_
+
+- Los módulos add-on piden una licencia de organización con cupos editor y guest; sin ella, el workspace, el 3D, los planos y la planificación funcionan como antes
+- Flujo de producción de una planta: ver cómo pasa cada producto y definirlo tocando el plano
+- Descargas de Mac, Android y Quest con las mismas funciones que la versión web
+
+- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.7.0), [Android and Quest](https://github.com/gabgiani/ensemble-downloads/releases/tag/android-v0.7.0)
+
 ### 0.6.2 · 2026-11-26 · Factory digital twin in the Mac app: mobile robots, forklifts, warehouse racking and layout lock
 - Factory floor plans to scale with robots, operators, palletizing, production and energy indicators, overhead installations and country standards
 - Mobile robots take full pallets to storage, finding their way around machines and through doors; a forklift puts them away in warehouse racking
@@ -46,7 +59,6 @@ _En español: Gemelo digital de planta en la app de Mac: robots móviles, montac
 - Trabar la distribución o una sola máquina para que nada se mueva ni se borre por accidente
 - Un asistente del plano que trabaja con un servicio de IA, y respuestas leídas en voz alta en el equipo
 
-- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.6.2)
 
 ### 0.5.1 · 2026-11-24 · Page selector, split without repeats, title block fields and zone grid
 - Zone grid (letters and numbers around the frame, ISO 5457) on drawing sheets and on the schematic pages of the electrical documentation, to say where to look: C4. It can be turned off per document in Document settings
@@ -63,7 +75,6 @@ _En español: Selector de páginas, separar sin repetir, campos del cajetín y m
 - Todos los campos del cajetín, incluidos proyecto, aprobó, estado, idioma y tipo de documento, se editan en Document settings
 - Servidor actualizado para conservar la matriz de zonas de los documentos en los workspaces de DAFONET
 
-- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.5.1)
 
 ### 0.5.0 · 2026-11-23 · Control logic, cable and protection checks, three-phase loads, cabinet heat and electrical documentation
 - Control logic in industrial schematics: press buttons and watch coils pull their contacts in; a start-stop circuit with its seal-in contact stays on when released and drops out on stop; a contact follows the coil with its designator or the one you pick
@@ -94,7 +105,6 @@ _En español: Lógica de mando, cálculo de cables y protecciones, cargas trifá
 - La app abre donde la dejaste: los workspaces que tenías abiertos en este dispositivo, en DAFONET o en tu servidor, el que estabas viendo y su zoom
 - Servidor actualizado para los campos nuevos del esquema (bobina del contacto, largo y sección del cable, datos del documento)
 
-- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.5.0)
 
 ### 0.4.5 · 2026-11-23 · Circuit simulation fixes for industrial schematics
 - Sources drawn sideways, like a battery with its terminals left and right, are now simulated: the plus terminal is found by its name
@@ -109,7 +119,6 @@ _En español: Arreglos de la simulación de circuitos en esquemas industriales_
 - Los valores que escribes en la pestaña Simulate tienen espacio para leerse
 - La pestaña de simulación del esquema, la simulación industrial y el refinado con IA de esquemas industriales, como en 0.4.4
 
-- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.4.5)
 
 ### 0.4.4 · 2026-11-23 · Hand-drawn sketch to schematic, industrial electrical design and circuit simulation
 - Sketch to schematic: draw a circuit by hand and the AI builds an electronic or an industrial electrical schematic with real parts, wired terminal to terminal, next to the sketch and linked to it by a connector you can break
@@ -134,7 +143,6 @@ _En español: De boceto a mano a esquema, diseño eléctrico industrial y simula
 - La app sigue el idioma del dispositivo, con inglés como alternativa
 - Se arregló que el panel del esquema se estirara al cambiar el zoom
 
-- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.4.4)
 
 ### 0.4.2 · 2026-11-10 · Drawing check against the 3D part, and a design simulator with a wind tunnel
 - Drawing check: compare a PDF drawing with its STEP part. The AI reads each dimension off the drawing and Ensemble measures the real geometry; every dimension gets a verdict (OK, out of tolerance, review, not checked) and can be shown on the 3D part with its label and dimension line
@@ -155,7 +163,6 @@ _En español: Chequeo del plano contra el 3D y un simulador de diseño con túne
 - Las chapas finas y las superficies abiertas ahora frenan el aire en el túnel de viento
 - Las etiquetas 3D del chequeo del plano se ven solo para la cota elegida
 
-- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.4.2), [Android and Quest](https://github.com/gabgiani/ensemble-downloads/releases/tag/android-v0.4.2)
 
 ### 0.4.1 · 2026-11-10 · Merge 3D models into one scene, exploded view, material checks and a camera you place
 - Merge models: drop one 3D card onto another (or use the Scene tab) to bring several STEP files into the same real 3D space, for example a board inside its enclosure
@@ -180,7 +187,6 @@ _En español: Fusionar modelos 3D en una escena, despiece, comprobaciones de mat
 - Android: arreglo del teclado en pantalla
 - Versión web: formulario de solicitud de acceso con empresa y rol obligatorios
 
-- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.4.1), [Android and Quest](https://github.com/gabgiani/ensemble-downloads/releases/tag/android-v0.4.1)
 
 ### 0.4.0 · 2026-11-09 · Workspace tabs, live Showcase, web version, wireframe mesh and a richer VR
 - Workspace tabs: several workspaces open at once (this device, DAFONET or your own server), one tap to switch, each remembers its zoom and position
@@ -215,7 +221,6 @@ _En español: Pestañas de workspaces, Showcase en vivo, versión web, malla tip
 - Versión web en el navegador, sin instalar nada: acceso solo por invitación (se pide con un formulario y el administrador lo aprueba)
 - Android: teléfono y tablet (APK), panel Quest y visor VR
 
-- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.4.0), [Android and Quest](https://github.com/gabgiani/ensemble-downloads/releases/tag/android-v0.4.0)
 
 ### 0.3.0 · 2026-11-08 · SolidWorks and AutoCAD files, free rotation, cleaner large models
 - Opens SolidWorks parts (.SLDPRT) and complete assemblies (.SLDASM) straight from the file, with their structure and part names
@@ -224,15 +229,12 @@ _En español: Pestañas de workspaces, Showcase en vivo, versión web, malla tip
 - 3D viewer: fixed the speckled, outlined patches that appeared on large assemblies when zoomed out (depth precision)
 - Analysis works on SolidWorks parts and assemblies; interference check and exact comparison still need a STEP
 - New builds: Meta Quest (VR viewer and the full app as a panel) and Android phones and tablets (sideloaded APK)
-- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.3.0), [Android and Quest](https://github.com/gabgiani/ensemble-downloads/releases/tag/android-v0.3.0)
 
 ### 0.2.6 · 2026-11-07 · Server and Mac app update
 - Ensemble Server 0.2.6 for macOS (Apple silicon) and Ensemble for Mac 0.2.6, signed and notarized
-- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.2.6)
 
 ### 0.2.5 · 2026-11-07 · First release of the Mac app
 - Ensemble for Mac 0.2.5 (Apple silicon, macOS 13 or later), signed with Developer ID and notarized
-- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.2.5)
 
 ### 0.2.4 · 2026-11-06 · Server for macOS and Windows installer
 - Ensemble Server 0.2.4 for macOS and the signed Windows installer
