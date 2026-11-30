@@ -31,6 +31,21 @@ Apps and installers for **Ensemble**, a workspace where a team puts the 3D model
 
 Notes are only as detailed as we can stand behind: versions before 0.3.0 were published without a changelog.
 
+### 0.7.1 · 2026-11-30 · Account security, and motor control in Robot design
+- Forgot your password: a code by email, in the app or on the web
+- Delete your account from the app
+- Invitations are emailed to the invited person; new passwords need ten characters or more
+- Robot design, Control tab (preview): move a simulated motor, or RobStride RS02 and RS03 motors through a USB-CAN adapter on a computer. Not yet tested with real motors
+
+_En español: Seguridad de las cuentas, y control de motores en Robot design_
+
+- ¿Olvidaste la contraseña?: un código por correo, en la app o en la web
+- Borra tu cuenta desde la app
+- Las invitaciones llegan por correo a la persona invitada; las contraseñas nuevas piden diez caracteres o más
+- Robot design, pestaña Control (preliminar): mueve un motor simulado, o motores RobStride RS02 y RS03 con un adaptador USB-CAN en una computadora. Todavía sin probar con motores reales
+
+- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.7.1), [Android and Quest](https://github.com/gabgiani/ensemble-downloads/releases/tag/android-v0.7.1)
+
 ### 0.7.0 · 2026-11-30 · Organization licences, and the digital twin in every download
 - Add-on modules need an organization licence with editor and guest seats; without one, the workspace, 3D, drawings and planning work as before
 - Production flow of a plant: see how each product goes through it and define it by tapping the plan
@@ -42,7 +57,6 @@ _En español: Licencias por organización, y el gemelo digital en todas las desc
 - Flujo de producción de una planta: ver cómo pasa cada producto y definirlo tocando el plano
 - Descargas de Mac, Android y Quest con las mismas funciones que la versión web
 
-- Downloads: [Mac app](https://github.com/gabgiani/ensemble-downloads/releases/tag/app-mac-v0.7.0), [Android and Quest](https://github.com/gabgiani/ensemble-downloads/releases/tag/android-v0.7.0)
 
 ### 0.6.2 · 2026-11-26 · Factory digital twin in the Mac app: mobile robots, forklifts, warehouse racking and layout lock
 - Factory floor plans to scale with robots, operators, palletizing, production and energy indicators, overhead installations and country standards
