@@ -1,11 +1,11 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "platform": "android-arm64",
-  "built_at": "2026-11-30T09:05:23+00:00",
+  "built_at": "2026-11-30T11:21:32+00:00",
   "minimum_os": "10",
   "signed": false,
-  "artifact": "ensemble-vr_0.7.0_arm64.apk",
-  "bytes": 113926945,
-  "sha256": "a05f98b95cdc8882d08db905e288ed950561e28de27f1a900ea239c83a14312e",
-  "download_url": "https://github.com/gabgiani/ensemble-downloads/releases/download/android-v0.7.0/ensemble-vr_0.7.0_arm64.apk"
+  "artifact": "ensemble-vr_0.7.1_arm64.apk",
+  "bytes": 114762529,
+  "sha256": "dfca9f359b06701c4aa893f2813f095843655f6a5094b7e079c672a485412276",
+  "download_url": "https://github.com/gabgiani/ensemble-downloads/releases/download/android-v0.7.1/ensemble-vr_0.7.1_arm64.apk"
 }

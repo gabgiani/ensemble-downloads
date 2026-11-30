@@ -1,11 +1,11 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "platform": "android-arm64",
-  "built_at": "2026-11-30T09:05:13+00:00",
+  "built_at": "2026-11-30T11:21:23+00:00",
   "minimum_os": "10",
   "signed": false,
-  "artifact": "ensemble-android_0.7.0_arm64.apk",
-  "bytes": 112304829,
-  "sha256": "11e6193933fb3b933f607bc7017d43c275ed9ef8de63db93b58cb1d7906bd8ad",
-  "download_url": "https://github.com/gabgiani/ensemble-downloads/releases/download/android-v0.7.0/ensemble-android_0.7.0_arm64.apk"
+  "artifact": "ensemble-android_0.7.1_arm64.apk",
+  "bytes": 113132221,
+  "sha256": "c57b82e4227d5ae1bd2e49cefa4380d7687de91712bb348a94deeb6cbe621beb",
+  "download_url": "https://github.com/gabgiani/ensemble-downloads/releases/download/android-v0.7.1/ensemble-android_0.7.1_arm64.apk"
 }
