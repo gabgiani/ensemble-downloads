@@ -1,6 +1,6 @@
 # Ensemble downloads
 
-Apps and installers for **Ensemble**, a workspace where a team puts the 3D model, the drawing, the discussion and the plan in one place. Educational version - free. Organizations - call us: +44 7446590764 or hello@dafo.ai
+Apps and installers for **Ensemble**, a workspace where a team puts the 3D model, the drawing, the discussion and the plan in one place. Educational version - free. [Organizations - call us](https://ensemble.dafonet.com/contact.html)
 
 - Factory digital twin and the other add-on modules need an organization licence. [What runs where](https://ensemble.dafonet.com/use-cases/factory-digital-twin.html#availability)
 
